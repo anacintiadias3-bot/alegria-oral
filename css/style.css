@@ -269,7 +269,7 @@ section { padding:96px 0; }
 }
 .split-seed.is-visible .split-seed-line { height:36px; }
 
-/* ---------- Cartões de serviços (usados também em servicos.php) ---------- */
+/* ---------- Cartões de serviços (usados também em servicos.html) ---------- */
 .services-grid { display:grid; grid-template-columns:repeat(3, 1fr); gap:24px; }
 .service-card {
   background:#fff; border:1px solid var(--color-border); border-radius: var(--radius-md);
@@ -293,7 +293,7 @@ section { padding:96px 0; }
 .service-card p { color:var(--color-text-muted); font-size:0.92rem; }
 .services-more { text-align:center; margin-top:44px; }
 
-/* ---------- Galeria de média dos doutores (index.php) ---------- */
+/* ---------- Galeria de média dos doutores (index.html) ---------- */
 .media-grid { display:grid; grid-template-columns:repeat(3, 1fr); gap:24px; }
 
 .media-card {

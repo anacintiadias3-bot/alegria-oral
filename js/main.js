@@ -643,3 +643,8 @@ mostrandoDepois=false;
   }
 
 });
+/* ---------- Ano actual no rodapé ---------- */
+(function () {
+  var anoEl = document.getElementById('anoAtual');
+  if (anoEl) anoEl.textContent = new Date().getFullYear();
+})();
